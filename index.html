@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://tahmidjawad.github.io/assets/profile.jpg">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/jpeg" href="assets/profile.jpg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=sniper-20261226">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -130,6 +130,29 @@
 6 high severity findings · 10 warnings</code></pre>
             <p>Illustrative summary from the included lab demo.</p>
           </div>
+        </div>
+      </article>
+
+      <article class="featured-project sniper-feature" id="sniper-project">
+        <div class="project-copy">
+          <p class="project-label">Featured network visualization project</p>
+          <h3>SNIPER: Network Topology &amp; Link Utilization</h3>
+          <p>Inspired by the topology visualization and operational analysis tools I developed in telecom network operations, SNIPER is an interactive lab dashboard for exploring multi-vendor connectivity, bandwidth utilization and network resilience.</p>
+          <ul class="feature-list">
+            <li>Explore a fictional topology of 12 routers and 21 links across two regions.</li>
+            <li>Inspect link capacity and utilization, identify congestion and simulate a link failure without touching a real device.</li>
+          </ul>
+          <div class="tags" aria-label="Technologies"><span>Python</span><span>NetworkX</span><span>SQLite</span><span>JavaScript</span><span>IP/MPLS</span></div>
+          <div class="project-actions">
+            <a class="button primary" href="sniper/">Explore SNIPER <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/Tahmidjawad/network-automation/blob/main/docs/sniper.md" target="_blank" rel="noopener noreferrer">Code &amp; documentation <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="fine-print">Personal lab implementation using synthetic data, not employer source code or production measurements.</p>
+        </div>
+        <div class="project-preview sniper-preview">
+          <div class="preview-header"><span>SNIPER topology preview</span><a href="sniper/">Open dashboard <span aria-hidden="true">↗</span></a></div>
+          <iframe src="sniper/?embed=1" class="sniper-frame" title="SNIPER fictional network topology preview" loading="lazy"></iframe>
+          <p class="sniper-preview-caption">Red links indicate utilization above 80%. Open the dashboard for the link inspection and simulated failure tools.</p>
         </div>
       </article>
 
@@ -335,4 +358,5 @@
   </script>
 </body>
 </html>
+
 
