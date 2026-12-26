@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tahmid Jawad | Network &amp; Systems Engineer</title>
-  <meta name="description" content="Tahmid Jawad is a network and systems engineer with 3+ years of telecom industry experience in IP/MPLS, multi-vendor infrastructure, Python automation and network operations. Based in Germany.">
+  <meta name="description" content="Tahmid Jawad is a network and systems engineer with 3+ years of telecom industry experience in IP/MPLS, multi-vendor infrastructure, Python automation, network operations and hands-on AWS, Terraform, Kubernetes and CI/CD projects. Based in Germany.">
   <meta name="theme-color" content="#0b121d">
   <link rel="canonical" href="https://tahmidjawad.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Tahmid Jawad | Network &amp; Systems Engineer">
-  <meta property="og:description" content="Multi-vendor network operations, IP/MPLS, Python automation and practical engineering projects.">
+  <meta property="og:description" content="Multi-vendor network operations, IP/MPLS, Python automation, cloud infrastructure and DevOps lab projects.">
   <meta property="og:url" content="https://tahmidjawad.github.io/">
   <meta property="og:image" content="https://tahmidjawad.github.io/assets/profile.jpg">
   <meta name="twitter:card" content="summary">
@@ -53,7 +53,7 @@
         <p class="availability"><span class="status-dot" aria-hidden="true"></span> Open to full-time, working student &amp; research opportunities</p>
         <h1 id="name">Tahmid Jawad<span>.</span></h1>
         <p class="hero-role">Network &amp; Systems Engineer</p>
-        <p class="hero-description">I turn complex network operations into reliable, repeatable workflows. With over three years of experience in telecom infrastructure, I specialize in IP/MPLS networks, multi-vendor troubleshooting and Python automation.</p>
+        <p class="hero-description">I turn complex infrastructure operations into reliable, repeatable workflows. With over three years of telecom industry experience, my background includes IP/MPLS networks, multi-vendor troubleshooting, Python automation and server administration. I also build hands-on cloud and DevOps projects using AWS, Terraform, Docker, Kubernetes and CI/CD.</p>
         <p class="hero-context">Currently pursuing an M.Sc. in Communication and Information Technology at the University of Bremen, Germany.</p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
@@ -70,7 +70,7 @@
           <img src="assets/profile.jpg" width="1365" height="2048" alt="Portrait of Tahmid Jawad" fetchpriority="high">
         </div>
         <figcaption class="portrait-caption">
-          <div><strong>Tahmid Jawad</strong><span>Bremerhaven, Germany</span></div>
+          <div><strong>Tahmid Jawad</strong><span>Germany</span></div>
           <span class="photo-status">M.Sc. CIT<br>University of Bremen</span>
         </figcaption>
       </figure>
@@ -85,7 +85,7 @@
 
     <section id="projects" class="section" aria-labelledby="projects-title">
       <div class="section-heading">
-        <div><h2 id="projects-title">Selected projects</h2><p>Practical engineering, with code you can explore.</p></div>
+        <div><h2 id="projects-title">Selected projects</h2><p>Network automation, cloud infrastructure and DevOps engineering.</p></div>
         <a class="text-link" href="https://github.com/Tahmidjawad" target="_blank" rel="noopener noreferrer">All repositories <span aria-hidden="true">↗</span></a>
       </div>
       <article class="featured-project">
@@ -132,6 +132,59 @@
           </div>
         </div>
       </article>
+
+      <div class="lab-heading">
+        <h3>Cloud &amp; DevOps self-learning projects</h3>
+        <p>Hands-on engineering labs that expand my infrastructure experience beyond traditional telecom networks.</p>
+      </div>
+      <div class="card-grid three lab-grid">
+        <article class="lab-card">
+          <div class="lab-visual cloud-visual" aria-hidden="true">
+            <div class="lab-node">Terraform-provisioned AWS</div>
+            <div class="lab-arrow">↓</div>
+            <div class="lab-node-row"><span>S3 + CloudFront</span><span>Load balancer + EC2</span></div>
+            <div class="lab-arrow"> </div>
+            <div class="lab-node">VPC · public / private subnets</div>
+          </div>
+          <div class="lab-copy">
+            <h4>3-Tier AWS Infrastructure with Terraform</h4>
+            <p>Designed and provisioned a production-style lab architecture using Infrastructure as Code, including a VPC, public and private subnets, Internet Gateway, load balancer, EC2 backend services and an S3/CloudFront frontend.</p>
+            <p class="lab-focus"><strong>Engineering focus:</strong> cloud networking, infrastructure provisioning and service separation.</p>
+            <div class="tags"><span>AWS</span><span>Terraform</span><span>VPC</span><span>EC2</span><span>S3</span><span>CloudFront</span></div>
+          </div>
+        </article>
+        <article class="lab-card">
+          <div class="lab-visual pipeline-visual" aria-hidden="true">
+            <div class="lab-node">GitHub Actions</div>
+            <div class="lab-arrow">↓</div>
+            <div class="lab-node">SonarQube quality gate</div>
+            <div class="lab-arrow">↓</div>
+            <div class="lab-node-row"><span>Helm</span><span>Kubernetes</span></div>
+          </div>
+          <div class="lab-copy">
+            <h4>CI/CD Pipeline with GitHub Actions &amp; SonarQube</h4>
+            <p>Implemented a CI/CD workflow integrating static code analysis, security checks and quality gate enforcement through SonarQube. Deployed applications to Kubernetes using Helm.</p>
+            <p class="lab-focus"><strong>Engineering focus:</strong> automated delivery, code quality and repeatable deployments.</p>
+            <div class="tags"><span>GitHub Actions</span><span>CI/CD</span><span>SonarQube</span><span>Helm</span><span>Kubernetes</span></div>
+          </div>
+        </article>
+        <article class="lab-card">
+          <div class="lab-visual cluster-visual" aria-hidden="true">
+            <div class="lab-node">EC2 control plane</div>
+            <div class="lab-arrow">↓</div>
+            <div class="lab-node">EC2 worker node</div>
+            <div class="lab-arrow">↓</div>
+            <div class="lab-node-row"><span>NGINX workload</span><span>Kubernetes service</span></div>
+          </div>
+          <div class="lab-copy">
+            <h4>Kubernetes Cluster Deployment on AWS EC2</h4>
+            <p>Configured a multi-node Kubernetes cluster on EC2 using kubeadm, with a control plane and worker node. Deployed and exposed NGINX services and validated cluster networking and application accessibility.</p>
+            <p class="lab-focus"><strong>Engineering focus:</strong> Linux infrastructure, container orchestration and service networking.</p>
+            <div class="tags"><span>AWS EC2</span><span>Linux</span><span>Kubernetes</span><span>kubeadm</span><span>NGINX</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="lab-note">These projects were completed as independent learning and lab exercises, separate from my professional telecom experience.</p>
     </section>
 
     <section id="experience" class="section" aria-labelledby="experience-title">
@@ -188,8 +241,20 @@
       <div class="card-grid two">
         <article class="skill-card"><h3>IP networking</h3><div class="tags"><span>TCP/IP</span><span>Routing &amp; Switching</span><span>IP/MPLS</span><span>BGP</span><span>IGP</span><span>LDP</span><span>MPLS L2VPN</span><span>VLAN</span><span>STP</span><span>VPN &amp; Tunneling</span></div></article>
         <article class="skill-card"><h3>Automation &amp; programming</h3><div class="tags"><span>Python</span><span>Bash</span><span>TextFSM</span><span>Regex</span><span>Netmiko (lab)</span><span>Git</span><span>MATLAB</span><span>C</span><span>C++</span></div></article>
-        <article class="skill-card"><h3>Infrastructure &amp; monitoring</h3><div class="tags"><span>Huawei</span><span>Juniper</span><span>ZTE</span><span>DWDM</span><span>SNMP</span><span>NMS</span><span>Windows Server</span><span>Provisioning</span><span>Patch &amp; Backup</span><span>Incident Response</span></div></article>
+        <article class="skill-card"><h3>Infrastructure &amp; monitoring</h3><div class="tags"><span>Huawei</span><span>Juniper</span><span>ZTE</span><span>DWDM</span><span>SNMP</span><span>NMS</span><span>Linux</span><span>Windows Server</span><span>Provisioning</span><span>Patch &amp; Backup</span><span>Incident Response</span><span>Log Aggregation</span><span>Observability Fundamentals</span></div></article>
+        <article class="skill-card"><h3>Cloud &amp; infrastructure as code</h3><div class="tags"><span>AWS (lab)</span><span>Terraform</span><span>VPC</span><span>EC2</span><span>S3</span><span>CloudFront</span><span>Load Balancing</span><span>3-Tier Architecture</span><span>Serverless Basics</span></div></article>
+        <article class="skill-card"><h3>DevOps &amp; containerization</h3><div class="tags"><span>Docker</span><span>Kubernetes</span><span>Pods</span><span>Services</span><span>Deployments</span><span>GitHub Actions</span><span>CI/CD</span><span>SonarQube</span><span>Helm</span></div></article>
         <article class="skill-card"><h3>Data &amp; reporting</h3><div class="tags"><span>MySQL</span><span>SQLite</span><span>SQL</span><span>CSV/Excel</span><span>Data Validation</span><span>Data Visualization</span><span>Operational Reporting</span></div></article>
+      </div>
+    </section>
+
+    <section id="certifications" class="section" aria-labelledby="certifications-title">
+      <div class="section-heading"><div><h2 id="certifications-title">Certifications &amp; continuous learning</h2><p>Professional training and self-directed technical development.</p></div></div>
+      <div class="card-grid two">
+        <article class="learning-card"><p class="date">March 2026</p><h3>Mastering DevOps: From Fundamentals to Advanced Practices</h3><p>Ostad</p></article>
+        <article class="learning-card"><p class="date">February 2026</p><h3>Python Developer Certification</h3><p>freeCodeCamp · 300+ hours</p></article>
+        <article class="learning-card"><p class="date">January 2026</p><h3>Getting Started with Microsoft Excel</h3><p>Coursera</p></article>
+        <article class="learning-card"><p class="date">November 2021</p><h3>Foundations: Data, Data, Everywhere</h3><p>Google · Coursera</p></article>
       </div>
     </section>
 
@@ -249,7 +314,7 @@
     <section id="contact" class="section contact-section" aria-labelledby="contact-title">
       <div class="contact-copy">
         <h2 id="contact-title">Let’s connect.</h2>
-        <p>I am interested in network engineering, network automation, systems engineering and telecom infrastructure opportunities, including full-time and working student roles in Germany.</p>
+        <p>I am interested in network and systems engineering, infrastructure automation, cloud, DevOps, telecom and technical research opportunities. I am open to full-time and working student roles across Germany.</p>
         <a class="button primary" href="mailto:tj261998@gmail.com?subject=Professional%20Opportunity%20-%20Tahmid%20Jawad">Send me an email <span aria-hidden="true">↗</span></a>
       </div>
       <address class="contact-links">
@@ -257,7 +322,7 @@
         <a href="tel:+491784781318"><span>Phone</span><strong>+49 178 4781318</strong><span aria-hidden="true">↗</span></a>
         <a href="https://www.linkedin.com/in/tahmid-jawad/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>tahmid-jawad</strong><span aria-hidden="true">↗</span></a>
         <a href="https://github.com/Tahmidjawad" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>Tahmidjawad</strong><span aria-hidden="true">↗</span></a>
-        <div><span>Location</span><strong>Bremerhaven, Germany</strong></div>
+        <div><span>Location</span><strong>Germany</strong></div>
       </address>
     </section>
   </main>
@@ -270,3 +335,4 @@
   </script>
 </body>
 </html>
+
